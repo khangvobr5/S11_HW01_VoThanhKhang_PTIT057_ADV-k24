@@ -1,0 +1,33 @@
+$ npm test
+> test
+> node --test
+
+TAP version 13
+ok 1 - đặt được một lịch hợp lệ
+ok 2 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 3 - đặt chồng giờ cùng phòng bị từ chối
+ok 4 - hai lịch liền kề đều được nhận
+ok 5 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 6 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 7 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 8 - hủy lịch không tồn tại trả 404
+ok 9 - tiêu chí 1: hủy lịch trong tương lai thì được
+ok 10 - tiêu chí 2a: hủy lịch đã qua (ngày hôm qua) bị từ chối 409 và giữ nguyên Đã đặt
+ok 11 - tiêu chí 2b: hủy lịch hôm nay đã bắt đầu bị từ chối 409 và giữ nguyên Đã đặt
+ok 12 - tiêu chí 3: hủy các buổi còn lại chỉ hủy những buổi chưa bắt đầu
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+
+$ git diff --stat
+ server/index.js        | 33 ++++++++++++++++++++++++---------
+ src/MyBookingsView.jsx |  1 +
+ 2 files changed, 25 insertions(+), 9 deletions(-)
+
+$ git diff -- tests
+(trống — không sửa tệp test)
